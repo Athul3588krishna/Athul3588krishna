@@ -2,9 +2,15 @@
 
 # Hi 👋, I'm Athul Krishna
 
-### 🎓 MCA Student | 💻 MERN Stack Developer | 🖥️ Electron Desktop Application Developer | 🤖 AI & Machine Learning Enthusiast
+### 🎓 MCA Student | 💻 Full-Stack MERN Developer | 🖥️ Electron Developer | 🤖 AI & Computer Vision Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00C4FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;MERN+Stack+Developer;Electron+Desktop+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Real-world+Software;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=00C4FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;Full-Stack+MERN+Developer;Electron+Desktop+Application+Developer;AI+%7C+Computer+Vision+Enthusiast;Building+Real-world+Software;Always+Learning+New+Technologies"/>
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=Athul3588krishna&label=Profile%20Views&color=0e75b6&style=flat" />
+<img src="https://img.shields.io/github/followers/Athul3588krishna?style=social" />
+<img src="https://img.shields.io/github/stars/Athul3588krishna?style=social" />
+</p>
 
 </div>
 
@@ -12,33 +18,35 @@
 
 # 👨‍💻 About Me
 
-- 🎓 MCA Student
-- 💻 Full Stack MERN Developer
-- 🖥️ Desktop Application Developer using Electron.js
-- 🤖 AI & Machine Learning Enthusiast
+🎓 MCA student passionate about building scalable software and solving real-world problems through technology.
+
+- 💻 Full-Stack MERN Developer
+- 🖥️ Cross-platform Desktop Application Developer using Electron.js
+- 🤖 Exploring Artificial Intelligence & Machine Learning
 - 👁️ Interested in Computer Vision
 - 📊 Passionate about Predictive Analytics
-- 🚀 Love Building Real-world Applications
+- 🌱 Always learning modern technologies
+- 🚀 Love building impactful software
 
 ---
 
 # 🚀 Current Focus
 
-- ⚛️ React.js
+- ⚛️ Advanced React.js
 - 🌿 Node.js & Express.js
 - 🍃 MongoDB
-- 🖥️ Electron.js
-- 🤖 Artificial Intelligence
+- 🖥️ Electron.js Desktop Apps
+- 🤖 AI-powered Applications
 - 👁️ Computer Vision
-- 📊 Machine Learning
+- 📈 Machine Learning
 - 🧠 Deep Learning
-- 📈 Predictive Analytics
+- 🏗️ Software Architecture
 
 ---
 
-# 🛠 Tech Stack
+# 🛠️ Tech Stack
 
-## Programming Languages
+## 💻 Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=javascript,python,java,c,cpp,html,css"/>
@@ -46,7 +54,7 @@
 
 ---
 
-## Frontend
+## 🎨 Frontend
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,tailwind"/>
@@ -54,7 +62,7 @@
 
 ---
 
-## Backend
+## ⚙️ Backend
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express"/>
@@ -62,27 +70,7 @@
 
 ---
 
-## Desktop Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=electron"/>
-</p>
-
----
-
-## AI / Machine Learning
-
-- Ultralytics YOLOv11
-- OpenCV
-- TensorFlow
-- Scikit-learn
-- LightGBM
-- Meta Prophet
-- Pandas
-
----
-
-## Database
+## 🗄️ Database
 
 <p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite"/>
@@ -90,7 +78,29 @@
 
 ---
 
-## Tools
+## 🖥️ Desktop Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=electron"/>
+</p>
+
+---
+
+## 🤖 AI & Machine Learning
+
+- Ultralytics YOLO
+- OpenCV
+- TensorFlow
+- Scikit-learn
+- Pandas
+- NumPy
+- LightGBM
+- Prophet
+- Streamlit
+
+---
+
+## 🛠️ Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma"/>
@@ -102,155 +112,172 @@
 
 ## 🚖 Ey Auto
 
-A MERN-based Auto Rickshaw Booking Platform with real-time booking and tracking.
+> MERN-based Auto Rickshaw Booking Platform with real-time ride management.
 
-**Tech Stack**
+### Features
 
-- React
-- Node.js
-- Express.js
-- MongoDB
-- Socket.io
+- Real-time booking
+- Live tracking
+- JWT Authentication
+- Driver Dashboard
+- Passenger Dashboard
+- Admin Panel
+
+### Tech Stack
+
+`React` • `Node.js` • `Express.js` • `MongoDB` • `Socket.io`
 
 ---
 
 ## 🛒 Flipazon
 
-A full-stack MERN E-commerce platform.
+> Full-Stack MERN E-Commerce Platform
 
-**Features**
+### Features
 
-- User Authentication
+- Authentication
 - Product Management
 - Shopping Cart
-- Order Management
+- Orders
+- Admin Dashboard
+- Responsive UI
 
-**Tech Stack**
+### Tech Stack
 
-- React
-- Node.js
-- Express.js
-- MongoDB
+`React` • `Node.js` • `Express.js` • `MongoDB`
 
 ---
 
 ## 🖥️ Electron POS
 
-A cross-platform Desktop Point of Sale (POS) application.
+> Cross-platform Point of Sale Desktop Application
 
-**Features**
+### Features
 
-- Product Management
 - Billing System
+- Inventory
 - Invoice Generation
 - Sales Reports
+- Customer Management
 
-**Tech Stack**
+### Tech Stack
 
-- Electron.js
-- JavaScript
-- SQLite
+`Electron.js` • `JavaScript` • `SQLite`
 
 ---
 
-## 🔥 AI Burning & Micro-Dumping Spot Detection
+## 🔥 AI Burning & Illegal Waste Dump Detection
 
-An AI-powered environmental monitoring system that detects illegal waste dumping and plastic burning using CCTV and vehicle dashcam footage.
+AI-powered environmental monitoring system using Computer Vision.
 
-**Features**
+### Features
 
-- Illegal Dump Detection
-- Smoke & Fire Detection
-- Object Detection using YOLOv11
-- Inspector Dashboard
+- Illegal Waste Detection
+- Plastic Burning Detection
+- Smoke Detection
+- Fire Detection
+- Object Detection
+- Dashboard
 - Event Logging
 
-**Tech Stack**
+### Tech Stack
 
-- Python
-- YOLOv11
-- OpenCV
-- SQLite
-- Streamlit
+`Python` • `YOLO` • `OpenCV` • `SQLite` • `Streamlit`
 
 ---
 
-## 🩸 AI Blood Bank Demand & Critical Shortage Predictor
+## 🩸 AI Blood Bank Demand Prediction
 
-An AI-powered predictive analytics system that forecasts blood demand and identifies critical shortages before emergencies.
+Machine Learning system for predicting blood demand.
 
-**Features**
+### Features
 
 - Blood Demand Forecasting
 - Inventory Prediction
 - Emergency Alerts
 - Interactive Dashboard
 
-**Tech Stack**
+### Tech Stack
 
-- Python
-- Pandas
-- LightGBM
-- Meta Prophet
-- Streamlit
+`Python` • `Pandas` • `LightGBM` • `Prophet` • `Streamlit`
 
 ---
 
-## 💧 AI Groundwater Contamination & Coliform Risk Predictor
+## 💧 AI Groundwater Contamination Prediction
 
-An AI-based system that predicts bacterial contamination risk in open well water using environmental and weather-related parameters.
+AI system that predicts bacterial contamination risk in groundwater.
 
-**Features**
+### Features
 
-- Water Quality Risk Prediction
+- Risk Prediction
 - Rainfall Analysis
-- Soil-based Risk Assessment
-- AI Prediction Dashboard
+- Soil Analysis
+- Water Quality Dashboard
 
-**Tech Stack**
+### Tech Stack
 
-- Python
-- TensorFlow
-- Scikit-learn
-- Pandas
-- Streamlit
+`Python` • `TensorFlow` • `Scikit-learn` • `Pandas`
 
 ---
 
 # 📚 Currently Learning
 
-- Advanced React.js
+- Advanced React
 - Electron.js
+- System Design
+- Software Architecture
 - Deep Learning
 - Computer Vision
-- AI System Design
-- Software Architecture
+- AI Application Development
 
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Athul3588krishna/Athul3588krishna/output/github-contribution-grid-snake.svg" alt="snake animation" />
+<img src="https://raw.githubusercontent.com/Athul3588krishna/Athul3588krishna/output/github-contribution-grid-snake.svg"/>
 </p>
 
 # 📊 GitHub Statistics
 
-![](https://github-readme-stats.vercel.app/api?username=Athul3588krishna&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=Athul3588krishna&theme=tokyonight&hide_border=true)
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Athul3588krishna&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Athul3588krishna&layout=compact&theme=tokyonight&hide_border=true)
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athul3588krishna&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Athul3588krishna&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 ---
 
 # 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=Athul3588krishna&theme=tokyonight&no-frame=true&margin-w=15)
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Athul3588krishna&theme=tokyonight&no-frame=true&margin-w=10&margin-h=10"/>
+
+</p>
 
 ---
 
 # 📈 Contribution Graph
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=Athul3588krishna&theme=tokyo-night)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Athul3588krishna&theme=tokyo-night"/>
+
+---
+
+# 🎯 Goals for 2026
+
+- ✅ Build production-ready MERN applications
+- ✅ Develop AI-powered software solutions
+- ✅ Master Electron.js
+- ✅ Learn Cloud Deployment
+- ✅ Contribute to Open Source
+- ✅ Secure a Software Developer Internship
 
 ---
 
@@ -276,12 +303,16 @@ An AI-based system that predicts bacterial contamination risk in open well water
 
 # 💡 Quote
 
-> **"Turning ideas into intelligent software that solves real-world problems."**
+> **"Turning ideas into intelligent software that creates real-world impact."**
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for Visiting ⭐
+### ⭐ Thanks for Visiting My Profile ⭐
+
+If you like my work, don't forget to ⭐ my repositories!
+
+Happy Coding 🚀
 
 </div>
