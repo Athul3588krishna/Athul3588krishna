@@ -4,7 +4,7 @@
 
 ### 🎓 MCA Student | 💻 Full-Stack MERN Developer | 🖥️ Electron Developer | 🤖 AI Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=00C4FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;Full-Stack+MERN+Developer;Electron+Desktop+Application+Developer;Building+Real-world+Software"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=00C4FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;Full-Stack+MERN+Developer;Electron+Desktop+Application+Developer;AI+%26+Computer+Vision+Enthusiast;Building+Real-world+Software"/>
 
 <p>
 <img src="https://img.shields.io/github/followers/Athul3588krishna?style=social" />
@@ -24,6 +24,7 @@
 - 🤖 Interested in AI & Computer Vision
 - 🌱 Currently learning Deep Learning and System Design
 - 🚀 Passionate about building impactful software
+- 🧩 Interested in solving real-world problems through technology
 
 ---
 
@@ -32,40 +33,41 @@
 ## 💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=javascript,python,java,c,cpp,html,css"/>
+<img src="https://skillicons.dev/icons?i=javascript,python,java,c,cpp,html,css" />
 </p>
 
 ## 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,vite,bootstrap,tailwind"/>
+<img src="https://skillicons.dev/icons?i=react,vite,bootstrap,tailwind" />
 </p>
 
 ## ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 ## 🗄️ Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite" />
 </p>
 
-## 🖥️ Desktop
+## 🖥️ Desktop Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=electron"/>
+<img src="https://skillicons.dev/icons?i=electron" />
 </p>
 
-## 🤖 AI / ML
+## 🤖 AI / Machine Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=opencv,tensorflow"/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow" />
 </p>
 
-**Also Familiar With:** YOLO • Scikit-learn • Pandas • NumPy • Streamlit
+**Also Familiar With:**  
+YOLO • OpenCV • Scikit-learn • Pandas • NumPy • Streamlit
 
 ---
 
@@ -73,7 +75,14 @@
 
 ## 🚖 Ey Auto
 
-MERN-based Auto Rickshaw Booking Platform with real-time booking, live tracking and JWT authentication.
+A MERN-based Auto Rickshaw Booking Platform designed to provide convenient auto-rickshaw booking with real-time features.
+
+**Features:**
+- 🚕 Auto booking
+- 📍 Live location tracking
+- 🔐 JWT authentication
+- ⚡ Real-time communication
+- 👤 User and driver management
 
 **Tech:** React • Node.js • Express.js • MongoDB • Socket.io
 
@@ -81,7 +90,14 @@ MERN-based Auto Rickshaw Booking Platform with real-time booking, live tracking 
 
 ## 🛒 Flipazon
 
-Full-Stack MERN E-Commerce application featuring authentication, product management, shopping cart and admin dashboard.
+A full-stack MERN e-commerce application with modern shopping and administration features.
+
+**Features:**
+- 🔐 User authentication
+- 🛍️ Product management
+- 🛒 Shopping cart
+- 📦 Order management
+- 👨‍💼 Admin dashboard
 
 **Tech:** React • Node.js • Express.js • MongoDB
 
@@ -89,7 +105,14 @@ Full-Stack MERN E-Commerce application featuring authentication, product managem
 
 ## 🖥️ Electron POS
 
-Cross-platform Point of Sale application with billing, inventory management and sales reporting.
+A desktop Point of Sale application designed for efficient billing, inventory management and sales tracking.
+
+**Features:**
+- 🧾 Billing
+- 📦 Inventory management
+- 📊 Sales reporting
+- 💾 Local database
+- 🖥️ Desktop application
 
 **Tech:** Electron.js • JavaScript • SQLite
 
@@ -97,7 +120,14 @@ Cross-platform Point of Sale application with billing, inventory management and 
 
 ## 🔥 AI Waste Detection
 
-AI-powered environmental monitoring system capable of detecting illegal waste dumping, plastic burning, smoke and fire using Computer Vision.
+An AI-powered environmental monitoring system using computer vision to identify environmental hazards such as waste dumping, plastic burning, smoke and fire.
+
+**Features:**
+- ♻️ Waste detection
+- 🔥 Fire detection
+- 💨 Smoke detection
+- 🚯 Illegal dumping detection
+- 📷 Computer vision monitoring
 
 **Tech:** Python • YOLO • OpenCV • Streamlit
 
@@ -125,7 +155,7 @@ AI-powered environmental monitoring system capable of detecting illegal waste du
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Athul3588krishna&theme=tokyonight&no-frame=true"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Athul3588krishna&theme=tokyonight&no-frame=true&margin-w=10"/>
 
 </p>
 
@@ -133,9 +163,15 @@ AI-powered environmental monitoring system capable of detecting illegal waste du
 
 # 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Athul3588krishna&theme=tokyo-night"/>
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Athul3588krishna&theme=tokyo-night&hide_border=true"/>
+
+</p>
 
 ---
+
+# 🐍 Contribution Snake
 
 <p align="center">
 
@@ -150,15 +186,25 @@ AI-powered environmental monitoring system capable of detecting illegal waste du
 <p>
 
 <a href="https://github.com/Athul3588krishna">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<a href="https://www.linkedin.com/in/athul-krishna-48a75326b/">
+<img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="mailto:YOURMAIL@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
+<a href="mailto:athul1296krishna@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 
 </p>
+
+---
+
+<div align="center">
+
+### 💡 "Building ideas into real-world software."
+
+⭐ Feel free to explore my repositories and connect with me!
+
+</div>
