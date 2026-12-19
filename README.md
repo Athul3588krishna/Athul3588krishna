@@ -66,7 +66,7 @@ I'm also interested in integrating Artificial Intelligence into modern applicati
 **Tools & Technologies**
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
+<img src="https://skillicons.dev/icons?i=git,github,postman," />
 </p>
 
 **Additional Technologies**
